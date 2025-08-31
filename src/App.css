@@ -1,38 +1,87 @@
-.App {
-  text-align: center;
+.nav-link.dropdown-toggle::after {
+  display: none !important;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.BlackButton{
+    background-color: #262626;
 }
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.BlackButton:hover{
+    background-color: #000000;
 }
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.home-banner{
+    background-image: url(images/silver\ banner.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 75vh;
 }
-
-.App-link {
-  color: #61dafb;
+.OrangeButton{
+    background-color: #ff6600;
+    color: white;
+     border: none;
 }
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.OrangeButton:hover{
+    background-color: transparent;
+    color: black;
+    border: 1px solid blue;
+}
+.stat-bx1{
+    background-color: #262626;
+    p{
+        color: white;
+    }
+    .orange-txt{
+        color: #ff6600;
+    }
+}
+.stat-bx1:hover{
+    background-color: whitesmoke;
+    p{
+        color: black;
+    }
+    .orange-txt{
+        color: #ff6600;
+    }
+}
+.stat-bx2{
+    background-color: whitesmoke;
+    .white-txt{
+        color: black;
+    }
+}
+.stat-bx2:hover{
+    background-color: #2c2c2c;
+    .white-txt{
+        color: white;
+    }
+}
+.underlink{
+    text-decoration: none;
+}
+.underlink:hover{
+    text-decoration: underline blue;
+}
+.borderbtn{
+    color: white;
+    border: 1px solid #ff6600;
+}
+.borderbtn:hover{
+    border: 1px solid #fff;
+}
+.ft-list{
+    color: #262626;
+}
+.ft-list:hover{
+    color: #ff6600;
+}
+.wp{
+    text-decoration: none;
+}
+.wp:hover{
+    text-decoration: underline;
+}
+.icons{
+    color: #ff6600;
+}
+.icons:hover{
+    color: #262626;
 }

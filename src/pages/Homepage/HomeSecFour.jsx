@@ -26,10 +26,10 @@ const HomeSecFour = () => {
               </p>
             </Col>
             <Col md={6}>
-              <Row>
+              <Row className="gap-4">
                 <Col
                   md={6}
-                  className="stat-bx1 text-center me-4"
+                  className="stat-bx1 text-center"
                   style={{
                     height: "200px",
                     borderRadius: "10px",
@@ -47,7 +47,7 @@ const HomeSecFour = () => {
                 </Col>
                 <Col
                   md={6}
-                  className="stat-bx2 text-center mb-4"
+                  className="stat-bx2 text-center"
                   style={{
                     height: "200px",
                     borderRadius: "10px",
@@ -62,7 +62,7 @@ const HomeSecFour = () => {
                 </Col>
                 <Col
                   md={6}
-                  className="stat-bx2 text-center me-4"
+                  className="stat-bx2 text-center"
                   style={{
                     height: "200px",
                     borderRadius: "10px",

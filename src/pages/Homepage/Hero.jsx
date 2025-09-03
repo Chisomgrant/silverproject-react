@@ -2,8 +2,13 @@ import React from "react";
 import { Container, Button, Row, Col } from "react-bootstrap";
 import "../../App.css";
 import BlackButton from "../components/BlackButton";
+import { useNavigate } from "react-router-dom";
 
 const Hero = () => {
+  const navigate = useNavigate();
+  const learnMore = () => {
+    navigate("#");
+  }
   return (
     <>
       <div className="home-banner text-white pt-5">
@@ -34,7 +39,7 @@ const Hero = () => {
                 We specialise in driving digital transformation, technology
                 innovation, and sustainable business growth.
               </p>
-              <BlackButton />
+              <BlackButton onclick = {learnMore} />
             </Col>
           </Row>
         </Container>

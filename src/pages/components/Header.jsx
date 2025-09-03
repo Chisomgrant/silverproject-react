@@ -15,10 +15,9 @@ const Header = () => {
           <Navbar.Toggle aria-controls="navbarScroll" />
           <Navbar.Collapse id="navbarScroll">
             <Nav
-              className="me-auto my-2 my-lg-0 d-flex gap-4 fw-bold text-black"
+              className="ms-auto my-2 my-lg-0 d-flex gap-4 fw-bold text-black"
               style={{
                   maxHeight: "100px",
-                  margin: "0 0 0 450px",
                   fontSize: "18px"
               }}
               navbarScroll
